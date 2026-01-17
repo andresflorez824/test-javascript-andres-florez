@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Las Pulgas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Shrikhand&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='100'%3E🫟%3C/text%3E%3C/svg%3E">
+
+
+</head>
+<body>
+  <button id="next">
+  <a href ="index.html">siguiente</a>
+</button>
+
+<button id="inicio">
+  <a href ="index.html">inicio</a>
+</button>
+
+<button id="prev">
+  <a href ="index.html">Anterior</a>
+</button>
+
+
+
+  <header>
+    <h1>Las Pulgas 🫟</h1>
+
+    <input 
+      type="text" 
+      id="search"
+      placeholder="Buscar producto..."
+    >
+
+    <select id="sort">
+      <option value="">Ordenar</option>
+      <option value="price-asc">Precio menor a mayor</option>
+      <option value="price-desc">Precio mayor a menor</option>
+      <option value="az">A - Z</option>
+      <option value="za">Z - A</option>
+    </select>
+  </header>
+
+  <main>
+    <section id="products"></section>
+
+    <aside id="cart">
+      <h2>Carrito</h2>
+      <div id="cart-items"></div>
+      <p id="total">Total: $0</p>
+    </aside>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
